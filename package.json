@@ -9,7 +9,7 @@
   "main": "index.js",
   "types": "module",
   "scripts": {
-    "dev": "tsx watch server.ts"
+    "dev": "tsx watch src/server.ts"
   },
   "dependencies": {
     "fastify": "^5.12.8"
